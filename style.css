@@ -1,0 +1,93 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+/* All Sections */
+section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+/* Home Section */
+#home {
+    background: linear-gradient(135deg, #2d1b69, #121212);
+    text-align: center;
+}
+
+/* Skills Section */
+#skills {
+    background-color: #1e1e1e;
+}
+
+/* Projects Section */
+#projects {
+    background-color: #2d1b69;
+}
+
+/* Contact Section */
+#contact {
+    background-color: black;
+}
+
+/* Profile Photo */
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #b388ff;
+    margin-bottom: 20px;
+}
+
+/* Cards */
+.card {
+    background-color: #222;
+    color: white;
+    border: 1px solid #b388ff;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Navbar */
+.navbar {
+    background-color: #000 !important;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #b388ff !important;
+}
+
+/* Headings */
+h1, h2 {
+    color: purple;
+    font-weight: bold;
+    
+}
+p{
+    color: #b388ff;
+    }
+
+/* Buttons */
+.btn-primary {
+    background-color: #9c27b0;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #b388ff;
+}
